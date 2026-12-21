@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nomatravel55-cyber.github.io/noma-travel/sitemap.xml
